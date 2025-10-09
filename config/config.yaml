@@ -1,0 +1,11 @@
+app:
+  input_path: data/input/global_mobility_data_entrega_productos.csv
+  #output_base_path: data/processed
+  output_base_path: data/output
+  start_date: 2025-05-01
+  end_date: 2025-05-31
+  country: GT
+
+logging:
+  level: INFO
+  log_file: logs/app.log

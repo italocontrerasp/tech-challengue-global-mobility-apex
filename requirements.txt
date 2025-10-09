@@ -1,0 +1,5 @@
+pyspark==3.5.1
+omegaconf==2.3.0
+pyarrow>=12
+setuptools
+pandas>=2.0.0
